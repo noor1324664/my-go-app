@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: go-web-app
-        image: my-go-app:v1
+        image: aykhan19/go-web-app:v1
         ports:
         - containerPort: 80
